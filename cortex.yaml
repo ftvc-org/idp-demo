@@ -1,0 +1,13 @@
+openapi: 3.0.1
+info:
+  title: idp-demo
+  description: This is sample maven template
+  x-cortex-tag: idp-demo
+  x-cortex-type: service
+  x-cortex-git:
+    github:
+      repository: ftvc-org/idp-demo
+  x-cortex-static-analysis:
+    sonarqube:
+      alias: SonarCloud
+      project: ftvc-org_idp-demo
